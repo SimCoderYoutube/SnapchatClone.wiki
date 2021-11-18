@@ -20,5 +20,5 @@ We use GitHub issues to track public bugs. Please ensure your description is
 clear and has sufficient instructions to be able to reproduce the issue.
 
 ## License
-By contributing to myCryptoLink, you agree that your contributions will be licensed
+By contributing to SnapchatClone, you agree that your contributions will be licensed
 under its MIT license.
